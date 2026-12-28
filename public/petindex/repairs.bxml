@@ -366,7 +366,7 @@ version of the video board for the original PET that went bad frequently.</p>
       <subitem name="Classic Computing Forum" link="http://forum.classic-computing.de/index.php?page=Thread&amp;threadID=7129">
 	<desc>A collection of helpful documents for the repair of a PET. Note the forum is in German, but the documents usually are in English).</desc>
       </subitem>
-      <subitem name="Vintage Computer Forum" link="http://www.vintage-computer.com/vcforum/forumdisplay.php?21-Commodore">
+      <subitem name="Vintage Computer Federation Forum" link="https://forum.vcfed.org/index.php?forums/pet/">
 	<desc>Very(!) helpful people in this forum.</desc>
       </subitem>
       <subitem name="Diagnostic Manuals" link="http://www.commodore.ca/manuals/default.htm">commodore.ca has a number of diagnostic manuals. 
@@ -394,7 +394,7 @@ version of the video board for the original PET that went bad frequently.</p>
 	that produced the pulse was too early. And the cause of this was the the NAND that produced the reset signal only used 
 	one input and did not obey the clock input. So the video pulse actually reset itself, thus becoming very short and weak.
 	</p>
-	<p>The original web site seems gone, but there is <a class="extlink" target="_new" href="http://www.vintage-computer.com/vcforum/showthread.php?25264-Another-PET-2001-motherboard-needs-your-help...">the Vintage Computer Forum on that machine</a>.
+	<p>The original web site seems gone, but there is <a class="extlink" target="_new" href="https://forum.vcfed.org/index.php?threads/another-pet-2001-motherboard-needs-your-help.25664/">the Vintage Computer Forum on that machine</a>.
 	</p>
 	</desc>
       </subitem>
